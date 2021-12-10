@@ -1,4 +1,4 @@
-````# Sistema Embebido para monitoreo de Invernadero 
+# Sistema Embebido para monitoreo de Invernadero 
 ## El sistema embebido  Iot utiliza los siguientes componentes:
 1. Microcontrolador ESP32 (4cuatro)
 2. Protoboard(4 cuatro)
