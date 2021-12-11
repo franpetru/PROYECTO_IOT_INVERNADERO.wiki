@@ -22,8 +22,8 @@ por otro lado copiar Y crear en su servidor la estructura de la Base de Datos pr
 
 # Equipo de programación
 
-#Carolina Garces -Mauro Petrillo-Francisco Petrucelli-Daniel Creche 
-Diplomatura en Programación Aplicada a IOT Universidad Tecnologica Nacional -Facultar Regional del Nequen 
+Carolina Garces -Mauro Petrillo-Francisco Petrucelli-Daniel Creche 
+ 
 
 
 
