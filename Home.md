@@ -16,6 +16,7 @@
 # Implementación:
  Debera conectar su ESP32 y cargar el codigo "modulo.cpp"correspondiente para cada uno de los sensores o actuadores,debera ingresar de manera manual los datos de conexion : estos son nombre de la red wifi y contraseña ,para que el ESP32 pueda conectarse .
 por otro lado copiar Y crear en su servidor la estructura de la Base de Datos proporcionada , en el software NODE-RED, importar el archivo JSON del FLow .
+![](https://mauropetrillo.com.ar/UTN_IOT_Grupo_5/Flow%20nodered.JPG)
 ![](https://mauropetrillo.com.ar/UTN_IOT_Grupo_5/Columnas%20de%20la%20Base%20de%20Datos.jpeg)
 ![](https://mauropetrillo.com.ar/UTN_IOT_Grupo_5/Grafana.JPG)
 ![](https://mauropetrillo.com.ar/UTN_IOT_Grupo_5/Interface_dashboard.JPG)
